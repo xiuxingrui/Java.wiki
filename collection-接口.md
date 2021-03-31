@@ -1,0 +1,1 @@
+collection 接口实现
